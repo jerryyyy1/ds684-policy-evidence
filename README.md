@@ -1,6 +1,9 @@
 # Policy evidence and unsupported decisions
 
-**Contributor:** Yihao Sheng.
+## Team contributions
+
+- **Yuanheng Duan** led code development and the AIE, including running the model evaluation and analyzing its results.
+- **Yihao Sheng** led the ADA and prepared the written report.
 
 **Research question.** When an AI assistant advises a user based on supplied
 policy documents, does it reach a supported decision, cite the decisive rule
