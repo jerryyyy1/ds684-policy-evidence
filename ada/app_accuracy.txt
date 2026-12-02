@@ -1,0 +1,5 @@
+Tips for using Gemini Apps responsibly; Is Gemini able to explain how it works?
+
+Gemini can hallucinate and present inaccurate information as factual
+
+Analyst paraphrase: The page gives misrepresentation of the system itself as a failure example, recommends double-checking answers about people, and limits reliance on professional advice.

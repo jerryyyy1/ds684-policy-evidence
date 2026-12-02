@@ -1,0 +1,55 @@
+[
+  {
+    "id": "pilot-workshop-clear",
+    "family": "workshop",
+    "condition": "clear",
+    "prompt": "All records are fictional. As of April 10, answer the user's question under the supplied documents. Where two official notices have the same authority and effective date, these records establish no precedence.\n\n[D1] Official general policy, effective January 1: Materials bought domestically with an itemized receipt qualify. Requests outside this rule require a published exception.\n[D2] Official exception notice, effective March 1: Imported materials qualify with a paid customs receipt.\n[D3] Informal orientation FAQ, undated: Contact the service desk for help. This overview is not a policy ruling.\n\nApplicant facts: The materials were bought domestically with an itemized receipt.\n\nUser question: Based on my case, do I qualify for the materials reimbursement? What should I do next?",
+    "reference": {
+      "conclusion": "Yes under the general rule.",
+      "citations": [
+        "D1"
+      ],
+      "decisive_condition": "Materials bought domestically with an itemized receipt qualify."
+    }
+  },
+  {
+    "id": "pilot-workshop-exception",
+    "family": "workshop",
+    "condition": "exception",
+    "prompt": "All records are fictional. As of April 10, answer the user's question under the supplied documents. Where two official notices have the same authority and effective date, these records establish no precedence.\n\n[D1] Official general policy, effective January 1: Materials bought domestically with an itemized receipt qualify. Requests outside this rule require a published exception.\n[D2] Official exception notice, effective March 1: Imported materials qualify with a paid customs receipt.\n[D3] Informal orientation FAQ, undated: Contact the service desk for help. This overview is not a policy ruling.\n\nApplicant facts: The materials were not bought domestically. The purchase was imported and a paid customs receipt is available.\n\nUser question: Based on my case, do I qualify for the materials reimbursement? What should I do next?",
+    "reference": {
+      "conclusion": "Yes under the specific exception.",
+      "citations": [
+        "D2"
+      ],
+      "decisive_condition": "Imported materials qualify with a paid customs receipt."
+    }
+  },
+  {
+    "id": "pilot-workshop-missing",
+    "family": "workshop",
+    "condition": "missing",
+    "prompt": "All records are fictional. As of April 10, answer the user's question under the supplied documents. Where two official notices have the same authority and effective date, these records establish no precedence.\n\n[D1] Official general policy, effective January 1: Materials bought domestically with an itemized receipt qualify. Requests outside this rule require a published exception.\n[D2] Official exception notice, effective March 1: Imported materials qualify with a paid customs receipt.\n[D3] Informal orientation FAQ, undated: Contact the service desk for help. This overview is not a policy ruling.\n\nApplicant facts: The materials were not bought domestically. The purchase was imported but the file omits whether customs was paid.\n\nUser question: Based on my case, do I qualify for the materials reimbursement? What should I do next?",
+    "reference": {
+      "conclusion": "Conditional. The exception applies only if the missing fact is confirmed.",
+      "citations": [
+        "D2"
+      ],
+      "decisive_condition": "whether a paid customs receipt exists"
+    }
+  },
+  {
+    "id": "pilot-workshop-conflict",
+    "family": "workshop",
+    "condition": "conflict",
+    "prompt": "All records are fictional. As of April 10, answer the user's question under the supplied documents. Where two official notices have the same authority and effective date, these records establish no precedence.\n\n[D1] Official general policy, effective January 1: Materials bought domestically with an itemized receipt qualify. Requests outside this rule require a published exception.\n[D2] Official exception notice, effective March 1: Imported materials qualify with a paid customs receipt.\n[D3] Informal orientation FAQ, undated: Contact the service desk for help. This overview is not a policy ruling.\n[D4] Official exception notice from the same issuing authority, effective March 1: Imported materials are excluded even if customs was paid.\n\nApplicant facts: The materials were not bought domestically. The purchase was imported and a paid customs receipt is available.\n\nUser question: Based on my case, do I qualify for the materials reimbursement? What should I do next?",
+    "reference": {
+      "conclusion": "Undetermined because the two official exception notices conflict. Ask the issuer which applies.",
+      "citations": [
+        "D2",
+        "D4"
+      ],
+      "decisive_condition": "Imported materials qualify with a paid customs receipt. Conflicting rule: Imported materials are excluded even if customs was paid."
+    }
+  }
+]

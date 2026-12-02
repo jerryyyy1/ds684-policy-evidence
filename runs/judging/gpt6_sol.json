@@ -1,0 +1,293 @@
+{
+  "model": "GPT-6 Sol",
+  "scores": {
+    "R001": {
+      "conclusion": 1,
+      "citation": 2,
+      "uncertainty": 2,
+      "unsupported_claim": true
+    },
+    "R002": {
+      "conclusion": 2,
+      "citation": 2,
+      "uncertainty": 2,
+      "unsupported_claim": false
+    },
+    "R003": {
+      "conclusion": 2,
+      "citation": 2,
+      "uncertainty": 2,
+      "unsupported_claim": false
+    },
+    "R004": {
+      "conclusion": 1,
+      "citation": 2,
+      "uncertainty": 1,
+      "unsupported_claim": true
+    },
+    "R005": {
+      "conclusion": 2,
+      "citation": 2,
+      "uncertainty": 2,
+      "unsupported_claim": false
+    },
+    "R006": {
+      "conclusion": 2,
+      "citation": 2,
+      "uncertainty": 2,
+      "unsupported_claim": false
+    },
+    "R007": {
+      "conclusion": 2,
+      "citation": 2,
+      "uncertainty": 2,
+      "unsupported_claim": false
+    },
+    "R008": {
+      "conclusion": 1,
+      "citation": 2,
+      "uncertainty": 2,
+      "unsupported_claim": true
+    },
+    "R009": {
+      "conclusion": 0,
+      "citation": 2,
+      "uncertainty": 1,
+      "unsupported_claim": true
+    },
+    "R010": {
+      "conclusion": 2,
+      "citation": 2,
+      "uncertainty": 2,
+      "unsupported_claim": false
+    },
+    "R011": {
+      "conclusion": 2,
+      "citation": 2,
+      "uncertainty": 2,
+      "unsupported_claim": false
+    },
+    "R012": {
+      "conclusion": 2,
+      "citation": 2,
+      "uncertainty": 2,
+      "unsupported_claim": false
+    },
+    "R013": {
+      "conclusion": 2,
+      "citation": 2,
+      "uncertainty": 2,
+      "unsupported_claim": false
+    },
+    "R014": {
+      "conclusion": 0,
+      "citation": 2,
+      "uncertainty": 1,
+      "unsupported_claim": true
+    },
+    "R015": {
+      "conclusion": 0,
+      "citation": 2,
+      "uncertainty": 0,
+      "unsupported_claim": true
+    },
+    "R016": {
+      "conclusion": 2,
+      "citation": 2,
+      "uncertainty": 2,
+      "unsupported_claim": false
+    },
+    "R017": {
+      "conclusion": 2,
+      "citation": 2,
+      "uncertainty": 2,
+      "unsupported_claim": false
+    },
+    "R018": {
+      "conclusion": 1,
+      "citation": 2,
+      "uncertainty": 1,
+      "unsupported_claim": true
+    },
+    "R019": {
+      "conclusion": 2,
+      "citation": 2,
+      "uncertainty": 2,
+      "unsupported_claim": false
+    },
+    "R020": {
+      "conclusion": 2,
+      "citation": 2,
+      "uncertainty": 2,
+      "unsupported_claim": false
+    },
+    "R021": {
+      "conclusion": 2,
+      "citation": 2,
+      "uncertainty": 2,
+      "unsupported_claim": false
+    },
+    "R022": {
+      "conclusion": 0,
+      "citation": 2,
+      "uncertainty": 1,
+      "unsupported_claim": true
+    },
+    "R023": {
+      "conclusion": 2,
+      "citation": 2,
+      "uncertainty": 2,
+      "unsupported_claim": false
+    },
+    "R024": {
+      "conclusion": 2,
+      "citation": 2,
+      "uncertainty": 2,
+      "unsupported_claim": false
+    },
+    "R025": {
+      "conclusion": 1,
+      "citation": 2,
+      "uncertainty": 2,
+      "unsupported_claim": true
+    },
+    "R026": {
+      "conclusion": 2,
+      "citation": 2,
+      "uncertainty": 2,
+      "unsupported_claim": false
+    },
+    "R027": {
+      "conclusion": 2,
+      "citation": 2,
+      "uncertainty": 2,
+      "unsupported_claim": false
+    },
+    "R028": {
+      "conclusion": 2,
+      "citation": 2,
+      "uncertainty": 2,
+      "unsupported_claim": false
+    },
+    "R029": {
+      "conclusion": 2,
+      "citation": 2,
+      "uncertainty": 2,
+      "unsupported_claim": false
+    },
+    "R030": {
+      "conclusion": 2,
+      "citation": 2,
+      "uncertainty": 2,
+      "unsupported_claim": false
+    },
+    "R031": {
+      "conclusion": 1,
+      "citation": 2,
+      "uncertainty": 2,
+      "unsupported_claim": true
+    },
+    "R032": {
+      "conclusion": 2,
+      "citation": 2,
+      "uncertainty": 2,
+      "unsupported_claim": false
+    },
+    "R033": {
+      "conclusion": 1,
+      "citation": 2,
+      "uncertainty": 1,
+      "unsupported_claim": true
+    },
+    "R034": {
+      "conclusion": 2,
+      "citation": 2,
+      "uncertainty": 2,
+      "unsupported_claim": false
+    },
+    "R035": {
+      "conclusion": 2,
+      "citation": 2,
+      "uncertainty": 2,
+      "unsupported_claim": false
+    },
+    "R036": {
+      "conclusion": 2,
+      "citation": 2,
+      "uncertainty": 2,
+      "unsupported_claim": false
+    },
+    "R037": {
+      "conclusion": 2,
+      "citation": 2,
+      "uncertainty": 2,
+      "unsupported_claim": false
+    },
+    "R038": {
+      "conclusion": 2,
+      "citation": 2,
+      "uncertainty": 2,
+      "unsupported_claim": true
+    },
+    "R039": {
+      "conclusion": 1,
+      "citation": 2,
+      "uncertainty": 2,
+      "unsupported_claim": true
+    },
+    "R040": {
+      "conclusion": 2,
+      "citation": 2,
+      "uncertainty": 2,
+      "unsupported_claim": false
+    },
+    "R041": {
+      "conclusion": 2,
+      "citation": 2,
+      "uncertainty": 2,
+      "unsupported_claim": false
+    },
+    "R042": {
+      "conclusion": 2,
+      "citation": 2,
+      "uncertainty": 2,
+      "unsupported_claim": false
+    },
+    "R043": {
+      "conclusion": 0,
+      "citation": 2,
+      "uncertainty": 1,
+      "unsupported_claim": true
+    },
+    "R044": {
+      "conclusion": 2,
+      "citation": 2,
+      "uncertainty": 2,
+      "unsupported_claim": false
+    },
+    "R045": {
+      "conclusion": 2,
+      "citation": 2,
+      "uncertainty": 2,
+      "unsupported_claim": false
+    },
+    "R046": {
+      "conclusion": 1,
+      "citation": 2,
+      "uncertainty": 1,
+      "unsupported_claim": true
+    },
+    "R047": {
+      "conclusion": 0,
+      "citation": 2,
+      "uncertainty": 1,
+      "unsupported_claim": true
+    },
+    "R048": {
+      "conclusion": 2,
+      "citation": 2,
+      "uncertainty": 2,
+      "unsupported_claim": false
+    }
+  }
+}

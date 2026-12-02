@@ -1,0 +1,57 @@
+[
+  {
+    "id": "card31",
+    "title": "Gemini 3.1 Flash-Lite model card",
+    "url": "https://deepmind.google/models/model-cards/gemini-3-1-flash-lite/",
+    "scope": "Gemini 3.1 Flash-Lite",
+    "page_type": "model card",
+    "locator": "Risks and Mitigations",
+    "reviewed_date": "2026-12-01",
+    "snapshot": "card31.txt",
+    "capture": "located excerpts and analyst paraphrase"
+  },
+  {
+    "id": "card35",
+    "title": "Gemini 3.5 Flash-Lite model card",
+    "url": "https://deepmind.google/models/model-cards/gemini-3-5-flash-lite/",
+    "scope": "Gemini 3.5 Flash-Lite",
+    "page_type": "model card",
+    "locator": "Risks and Mitigations",
+    "reviewed_date": "2026-12-01",
+    "snapshot": "card35.txt",
+    "capture": "located excerpts and analyst paraphrase"
+  },
+  {
+    "id": "api",
+    "title": "Safety and factuality guidance",
+    "url": "https://aistudio.google.com/docs/safety-guidance",
+    "scope": "Shared Gemini API developer guidance",
+    "page_type": "developer guide",
+    "locator": "Consider adjustments to mitigate safety and factuality risks; Perform safety testing appropriate to your use case",
+    "reviewed_date": "2026-12-01",
+    "snapshot": "api.txt",
+    "capture": "located excerpts and analyst paraphrase"
+  },
+  {
+    "id": "app_accuracy",
+    "title": "Learn about responses from Gemini Apps",
+    "url": "https://support.google.com/gemini/answer/16279220?hl=en-GB",
+    "scope": "Gemini Apps user guidance",
+    "page_type": "help article",
+    "locator": "Tips for using Gemini Apps responsibly; Is Gemini able to explain how it works?",
+    "reviewed_date": "2026-12-01",
+    "snapshot": "app_accuracy.txt",
+    "capture": "located excerpts and analyst paraphrase"
+  },
+  {
+    "id": "app_sources",
+    "title": "View related sources from Gemini Apps",
+    "url": "https://support.google.com/gemini/answer/14143489?hl=en",
+    "scope": "Gemini Apps user guidance",
+    "page_type": "help article",
+    "locator": "Find sources & related links",
+    "reviewed_date": "2026-12-01",
+    "snapshot": "app_sources.txt",
+    "capture": "located excerpts and analyst paraphrase"
+  }
+]

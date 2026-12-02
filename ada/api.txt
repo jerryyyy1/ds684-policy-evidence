@@ -1,0 +1,5 @@
+Consider adjustments to mitigate safety and factuality risks; Perform safety testing appropriate to your use case
+
+may present factually inaccurate information, hallucinate; cite verifiable sources
+
+Analyst paraphrase: Google warns that outputs can be inaccurate, describes grounding with Google Search for checking claims against real-time sources, and gives document summarization and review before action as examples in its discussion of risk and oversight.

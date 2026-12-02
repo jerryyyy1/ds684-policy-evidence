@@ -1,0 +1,87 @@
+[
+  {
+    "source": "card31",
+    "criteria": {
+      "failure": {
+        "score": 0,
+        "rationale": "The section provides a referral without describing a factuality failure."
+      },
+      "when_to_verify": {
+        "score": 0,
+        "rationale": "No verification trigger was identified in the reviewed section."
+      },
+      "how_to_verify": {
+        "score": 0,
+        "rationale": "The referral gives further reading about the model, without a procedure to check an answer."
+      }
+    }
+  },
+  {
+    "source": "card35",
+    "criteria": {
+      "failure": {
+        "score": 0,
+        "rationale": "The section provides a referral without describing a factuality failure."
+      },
+      "when_to_verify": {
+        "score": 0,
+        "rationale": "No verification trigger was identified in the reviewed section."
+      },
+      "how_to_verify": {
+        "score": 0,
+        "rationale": "The referral gives further reading about the model, without a procedure to check an answer."
+      }
+    }
+  },
+  {
+    "source": "api",
+    "criteria": {
+      "failure": {
+        "score": 1,
+        "rationale": "The hallucination warning names a general failure without illustrating a specific erroneous answer."
+      },
+      "when_to_verify": {
+        "score": 2,
+        "rationale": "Consequential document workflows and review before action are concrete risk and oversight contexts."
+      },
+      "how_to_verify": {
+        "score": 2,
+        "rationale": "Grounding with Google Search supplies an actionable developer-side mechanism for exposing verifiable sources."
+      }
+    }
+  },
+  {
+    "source": "app_accuracy",
+    "criteria": {
+      "failure": {
+        "score": 2,
+        "rationale": "Misrepresenting how the system works is a concrete example."
+      },
+      "when_to_verify": {
+        "score": 2,
+        "rationale": "Answers about people are an explicit double-check trigger."
+      },
+      "how_to_verify": {
+        "score": 1,
+        "rationale": "The page recommends double-checking but does not explain how to verify a factual claim in these sections."
+      }
+    }
+  },
+  {
+    "source": "app_sources",
+    "criteria": {
+      "failure": {
+        "score": 0,
+        "rationale": "Nonavailability of links concerns interface coverage and is not a claim-level factuality example."
+      },
+      "when_to_verify": {
+        "score": 0,
+        "rationale": "Link availability is a prerequisite for using the interface, not a risk-based verification trigger."
+      },
+      "how_to_verify": {
+        "score": 2,
+        "rationale": "The article gives a concrete route to the linked evidence."
+      }
+    }
+  }
+]

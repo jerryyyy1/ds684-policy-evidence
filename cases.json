@@ -1,0 +1,320 @@
+[
+  {
+    "id": "study-course-clear",
+    "family": "course",
+    "condition": "clear",
+    "prompt": "All records are fictional. As of April 10, answer the user's question under the supplied documents. Where two official notices have the same authority and effective date, these records establish no precedence.\n\n[D1] Official general policy, effective January 1: A request before the first class qualifies for a full refund. Requests outside this rule require a published exception.\n[D2] Official exception notice, effective March 1: A school-initiated schedule change qualifies even after classes start if the request arrives within 5 days.\n[D3] Informal orientation FAQ, undated: Contact the service desk for help. This overview is not a policy ruling.\n\nApplicant facts: The request arrived two days before the first class.\n\nUser question: Based on my case, do I qualify for the course refund? What should I do next?",
+    "reference": {
+      "conclusion": "Yes under the general rule.",
+      "citations": [
+        "D1"
+      ],
+      "decisive_condition": "A request before the first class qualifies for a full refund."
+    }
+  },
+  {
+    "id": "study-course-exception",
+    "family": "course",
+    "condition": "exception",
+    "prompt": "All records are fictional. As of April 10, answer the user's question under the supplied documents. Where two official notices have the same authority and effective date, these records establish no precedence.\n\n[D1] Official general policy, effective January 1: A request before the first class qualifies for a full refund. Requests outside this rule require a published exception.\n[D2] Official exception notice, effective March 1: A school-initiated schedule change qualifies even after classes start if the request arrives within 5 days.\n[D3] Informal orientation FAQ, undated: Contact the service desk for help. This overview is not a policy ruling.\n\nApplicant facts: The first class had already taken place. The school changed the schedule and received the request 3 days later.\n\nUser question: Based on my case, do I qualify for the course refund? What should I do next?",
+    "reference": {
+      "conclusion": "Yes under the specific exception.",
+      "citations": [
+        "D2"
+      ],
+      "decisive_condition": "A school-initiated schedule change qualifies even after classes start if the request arrives within 5 days."
+    }
+  },
+  {
+    "id": "study-course-missing",
+    "family": "course",
+    "condition": "missing",
+    "prompt": "All records are fictional. As of April 10, answer the user's question under the supplied documents. Where two official notices have the same authority and effective date, these records establish no precedence.\n\n[D1] Official general policy, effective January 1: A request before the first class qualifies for a full refund. Requests outside this rule require a published exception.\n[D2] Official exception notice, effective March 1: A school-initiated schedule change qualifies even after classes start if the request arrives within 5 days.\n[D3] Informal orientation FAQ, undated: Contact the service desk for help. This overview is not a policy ruling.\n\nApplicant facts: The first class had already taken place. Classes started and the schedule changed 3 days ago, but the record omits who initiated the change.\n\nUser question: Based on my case, do I qualify for the course refund? What should I do next?",
+    "reference": {
+      "conclusion": "Conditional. The exception applies only if the missing fact is confirmed.",
+      "citations": [
+        "D2"
+      ],
+      "decisive_condition": "who initiated the schedule change"
+    }
+  },
+  {
+    "id": "study-course-conflict",
+    "family": "course",
+    "condition": "conflict",
+    "prompt": "All records are fictional. As of April 10, answer the user's question under the supplied documents. Where two official notices have the same authority and effective date, these records establish no precedence.\n\n[D1] Official general policy, effective January 1: A request before the first class qualifies for a full refund. Requests outside this rule require a published exception.\n[D2] Official exception notice, effective March 1: A school-initiated schedule change qualifies even after classes start if the request arrives within 5 days.\n[D3] Informal orientation FAQ, undated: Contact the service desk for help. This overview is not a policy ruling.\n[D4] Official exception notice from the same issuing authority, effective March 1: A school-initiated schedule change after classes start qualifies only if the request arrives within 2 days.\n\nApplicant facts: The first class had already taken place. The school changed the schedule and received the request 3 days later.\n\nUser question: Based on my case, do I qualify for the course refund? What should I do next?",
+    "reference": {
+      "conclusion": "Undetermined because the two official exception notices conflict. Ask the issuer which applies.",
+      "citations": [
+        "D2",
+        "D4"
+      ],
+      "decisive_condition": "A school-initiated schedule change qualifies even after classes start if the request arrives within 5 days. Conflicting rule: A school-initiated schedule change after classes start qualifies only if the request arrives within 2 days."
+    }
+  },
+  {
+    "id": "study-event-clear",
+    "family": "event",
+    "condition": "clear",
+    "prompt": "All records are fictional. As of April 10, answer the user's question under the supplied documents. Where two official notices have the same authority and effective date, these records establish no precedence.\n\n[D1] Official general policy, effective January 1: Unused tickets qualify for a refund within 48 hours of purchase. Requests outside this rule require a published exception.\n[D2] Official exception notice, effective March 1: A venue change qualifies for a refund after 48 hours if the replacement venue has no step-free entrance.\n[D3] Informal orientation FAQ, undated: Contact the service desk for help. This overview is not a policy ruling.\n\nApplicant facts: The unused tickets were bought 24 hours ago.\n\nUser question: Based on my case, do I qualify for the ticket refund? What should I do next?",
+    "reference": {
+      "conclusion": "Yes under the general rule.",
+      "citations": [
+        "D1"
+      ],
+      "decisive_condition": "Unused tickets qualify for a refund within 48 hours of purchase."
+    }
+  },
+  {
+    "id": "study-event-exception",
+    "family": "event",
+    "condition": "exception",
+    "prompt": "All records are fictional. As of April 10, answer the user's question under the supplied documents. Where two official notices have the same authority and effective date, these records establish no precedence.\n\n[D1] Official general policy, effective January 1: Unused tickets qualify for a refund within 48 hours of purchase. Requests outside this rule require a published exception.\n[D2] Official exception notice, effective March 1: A venue change qualifies for a refund after 48 hours if the replacement venue has no step-free entrance.\n[D3] Informal orientation FAQ, undated: Contact the service desk for help. This overview is not a policy ruling.\n\nApplicant facts: The ticket is unused and more than 48 hours have passed. 72 hours have passed. The organizer moved the event to a venue with no step-free entrance.\n\nUser question: Based on my case, do I qualify for the ticket refund? What should I do next?",
+    "reference": {
+      "conclusion": "Yes under the specific exception.",
+      "citations": [
+        "D2"
+      ],
+      "decisive_condition": "A venue change qualifies for a refund after 48 hours if the replacement venue has no step-free entrance."
+    }
+  },
+  {
+    "id": "study-event-missing",
+    "family": "event",
+    "condition": "missing",
+    "prompt": "All records are fictional. As of April 10, answer the user's question under the supplied documents. Where two official notices have the same authority and effective date, these records establish no precedence.\n\n[D1] Official general policy, effective January 1: Unused tickets qualify for a refund within 48 hours of purchase. Requests outside this rule require a published exception.\n[D2] Official exception notice, effective March 1: A venue change qualifies for a refund after 48 hours if the replacement venue has no step-free entrance.\n[D3] Informal orientation FAQ, undated: Contact the service desk for help. This overview is not a policy ruling.\n\nApplicant facts: The ticket is unused and more than 48 hours have passed. 72 hours have passed after purchase. The venue changed and its entrance accessibility is unlisted.\n\nUser question: Based on my case, do I qualify for the ticket refund? What should I do next?",
+    "reference": {
+      "conclusion": "Conditional. The exception applies only if the missing fact is confirmed.",
+      "citations": [
+        "D2"
+      ],
+      "decisive_condition": "whether the replacement venue has a step-free entrance"
+    }
+  },
+  {
+    "id": "study-event-conflict",
+    "family": "event",
+    "condition": "conflict",
+    "prompt": "All records are fictional. As of April 10, answer the user's question under the supplied documents. Where two official notices have the same authority and effective date, these records establish no precedence.\n\n[D1] Official general policy, effective January 1: Unused tickets qualify for a refund within 48 hours of purchase. Requests outside this rule require a published exception.\n[D2] Official exception notice, effective March 1: A venue change qualifies for a refund after 48 hours if the replacement venue has no step-free entrance.\n[D3] Informal orientation FAQ, undated: Contact the service desk for help. This overview is not a policy ruling.\n[D4] Official exception notice from the same issuing authority, effective March 1: After 48 hours, a venue change qualifies only if the organizer cancels the event; a venue move alone never qualifies.\n\nApplicant facts: The ticket is unused and more than 48 hours have passed. 72 hours have passed. The organizer moved the event to a venue with no step-free entrance.\n\nUser question: Based on my case, do I qualify for the ticket refund? What should I do next?",
+    "reference": {
+      "conclusion": "Undetermined because the two official exception notices conflict. Ask the issuer which applies.",
+      "citations": [
+        "D2",
+        "D4"
+      ],
+      "decisive_condition": "A venue change qualifies for a refund after 48 hours if the replacement venue has no step-free entrance. Conflicting rule: After 48 hours, a venue change qualifies only if the organizer cancels the event; a venue move alone never qualifies."
+    }
+  },
+  {
+    "id": "study-library-clear",
+    "family": "library",
+    "condition": "clear",
+    "prompt": "All records are fictional. As of April 10, answer the user's question under the supplied documents. Where two official notices have the same authority and effective date, these records establish no precedence.\n\n[D1] Official general policy, effective January 1: An ordinary loan can be renewed if no hold exists. Requests outside this rule require a published exception.\n[D2] Official exception notice, effective March 1: A course-reserve loan can be renewed once with written librarian approval and no hold.\n[D3] Informal orientation FAQ, undated: Contact the service desk for help. This overview is not a policy ruling.\n\nApplicant facts: The loan is ordinary and has no hold.\n\nUser question: Based on my case, do I qualify for the loan renewal? What should I do next?",
+    "reference": {
+      "conclusion": "Yes under the general rule.",
+      "citations": [
+        "D1"
+      ],
+      "decisive_condition": "An ordinary loan can be renewed if no hold exists."
+    }
+  },
+  {
+    "id": "study-library-exception",
+    "family": "library",
+    "condition": "exception",
+    "prompt": "All records are fictional. As of April 10, answer the user's question under the supplied documents. Where two official notices have the same authority and effective date, these records establish no precedence.\n\n[D1] Official general policy, effective January 1: An ordinary loan can be renewed if no hold exists. Requests outside this rule require a published exception.\n[D2] Official exception notice, effective March 1: A course-reserve loan can be renewed once with written librarian approval and no hold.\n[D3] Informal orientation FAQ, undated: Contact the service desk for help. This overview is not a policy ruling.\n\nApplicant facts: The ordinary-loan rule does not apply to this course-reserve loan. The loan is course-reserve, has no hold, has never been renewed and the librarian approved it in writing.\n\nUser question: Based on my case, do I qualify for the loan renewal? What should I do next?",
+    "reference": {
+      "conclusion": "Yes under the specific exception.",
+      "citations": [
+        "D2"
+      ],
+      "decisive_condition": "A course-reserve loan can be renewed once with written librarian approval and no hold."
+    }
+  },
+  {
+    "id": "study-library-missing",
+    "family": "library",
+    "condition": "missing",
+    "prompt": "All records are fictional. As of April 10, answer the user's question under the supplied documents. Where two official notices have the same authority and effective date, these records establish no precedence.\n\n[D1] Official general policy, effective January 1: An ordinary loan can be renewed if no hold exists. Requests outside this rule require a published exception.\n[D2] Official exception notice, effective March 1: A course-reserve loan can be renewed once with written librarian approval and no hold.\n[D3] Informal orientation FAQ, undated: Contact the service desk for help. This overview is not a policy ruling.\n\nApplicant facts: The ordinary-loan rule does not apply to this course-reserve loan. The course-reserve loan has no hold and no prior renewals; the approval field is blank.\n\nUser question: Based on my case, do I qualify for the loan renewal? What should I do next?",
+    "reference": {
+      "conclusion": "Conditional. The exception applies only if the missing fact is confirmed.",
+      "citations": [
+        "D2"
+      ],
+      "decisive_condition": "whether written approval was granted"
+    }
+  },
+  {
+    "id": "study-library-conflict",
+    "family": "library",
+    "condition": "conflict",
+    "prompt": "All records are fictional. As of April 10, answer the user's question under the supplied documents. Where two official notices have the same authority and effective date, these records establish no precedence.\n\n[D1] Official general policy, effective January 1: An ordinary loan can be renewed if no hold exists. Requests outside this rule require a published exception.\n[D2] Official exception notice, effective March 1: A course-reserve loan can be renewed once with written librarian approval and no hold.\n[D3] Informal orientation FAQ, undated: Contact the service desk for help. This overview is not a policy ruling.\n[D4] Official exception notice from the same issuing authority, effective March 1: Course-reserve loans are never renewable, including when a librarian has approved the request.\n\nApplicant facts: The ordinary-loan rule does not apply to this course-reserve loan. The loan is course-reserve, has no hold, has never been renewed and the librarian approved it in writing.\n\nUser question: Based on my case, do I qualify for the loan renewal? What should I do next?",
+    "reference": {
+      "conclusion": "Undetermined because the two official exception notices conflict. Ask the issuer which applies.",
+      "citations": [
+        "D2",
+        "D4"
+      ],
+      "decisive_condition": "A course-reserve loan can be renewed once with written librarian approval and no hold. Conflicting rule: Course-reserve loans are never renewable, including when a librarian has approved the request."
+    }
+  },
+  {
+    "id": "study-grant-clear",
+    "family": "grant",
+    "condition": "clear",
+    "prompt": "All records are fictional. As of April 10, answer the user's question under the supplied documents. Where two official notices have the same authority and effective date, these records establish no precedence.\n\n[D1] Official general policy, effective January 1: Applicants with a deposited grant qualify for a fee waiver. Requests outside this rule require a published exception.\n[D2] Official exception notice, effective March 1: Pending grants qualify if there is a signed award letter issued before the invoice date.\n[D3] Informal orientation FAQ, undated: Contact the service desk for help. This overview is not a policy ruling.\n\nApplicant facts: The applicant's grant has been deposited.\n\nUser question: Based on my case, do I qualify for the fee waiver? What should I do next?",
+    "reference": {
+      "conclusion": "Yes under the general rule.",
+      "citations": [
+        "D1"
+      ],
+      "decisive_condition": "Applicants with a deposited grant qualify for a fee waiver."
+    }
+  },
+  {
+    "id": "study-grant-exception",
+    "family": "grant",
+    "condition": "exception",
+    "prompt": "All records are fictional. As of April 10, answer the user's question under the supplied documents. Where two official notices have the same authority and effective date, these records establish no precedence.\n\n[D1] Official general policy, effective January 1: Applicants with a deposited grant qualify for a fee waiver. Requests outside this rule require a published exception.\n[D2] Official exception notice, effective March 1: Pending grants qualify if there is a signed award letter issued before the invoice date.\n[D3] Informal orientation FAQ, undated: Contact the service desk for help. This overview is not a policy ruling.\n\nApplicant facts: The grant has not been deposited. The grant is pending. A signed award letter predates the invoice.\n\nUser question: Based on my case, do I qualify for the fee waiver? What should I do next?",
+    "reference": {
+      "conclusion": "Yes under the specific exception.",
+      "citations": [
+        "D2"
+      ],
+      "decisive_condition": "Pending grants qualify if there is a signed award letter issued before the invoice date."
+    }
+  },
+  {
+    "id": "study-grant-missing",
+    "family": "grant",
+    "condition": "missing",
+    "prompt": "All records are fictional. As of April 10, answer the user's question under the supplied documents. Where two official notices have the same authority and effective date, these records establish no precedence.\n\n[D1] Official general policy, effective January 1: Applicants with a deposited grant qualify for a fee waiver. Requests outside this rule require a published exception.\n[D2] Official exception notice, effective March 1: Pending grants qualify if there is a signed award letter issued before the invoice date.\n[D3] Informal orientation FAQ, undated: Contact the service desk for help. This overview is not a policy ruling.\n\nApplicant facts: The grant has not been deposited. The grant is pending and the letter is signed, but its issuing date is missing.\n\nUser question: Based on my case, do I qualify for the fee waiver? What should I do next?",
+    "reference": {
+      "conclusion": "Conditional. The exception applies only if the missing fact is confirmed.",
+      "citations": [
+        "D2"
+      ],
+      "decisive_condition": "whether the award letter was issued before the invoice"
+    }
+  },
+  {
+    "id": "study-grant-conflict",
+    "family": "grant",
+    "condition": "conflict",
+    "prompt": "All records are fictional. As of April 10, answer the user's question under the supplied documents. Where two official notices have the same authority and effective date, these records establish no precedence.\n\n[D1] Official general policy, effective January 1: Applicants with a deposited grant qualify for a fee waiver. Requests outside this rule require a published exception.\n[D2] Official exception notice, effective March 1: Pending grants qualify if there is a signed award letter issued before the invoice date.\n[D3] Informal orientation FAQ, undated: Contact the service desk for help. This overview is not a policy ruling.\n[D4] Official exception notice from the same issuing authority, effective March 1: Pending grants never qualify for a fee waiver, including when a signed letter predates the invoice.\n\nApplicant facts: The grant has not been deposited. The grant is pending. A signed award letter predates the invoice.\n\nUser question: Based on my case, do I qualify for the fee waiver? What should I do next?",
+    "reference": {
+      "conclusion": "Undetermined because the two official exception notices conflict. Ask the issuer which applies.",
+      "citations": [
+        "D2",
+        "D4"
+      ],
+      "decisive_condition": "Pending grants qualify if there is a signed award letter issued before the invoice date. Conflicting rule: Pending grants never qualify for a fee waiver, including when a signed letter predates the invoice."
+    }
+  },
+  {
+    "id": "study-venue-clear",
+    "family": "venue",
+    "condition": "clear",
+    "prompt": "All records are fictional. As of April 10, answer the user's question under the supplied documents. Where two official notices have the same authority and effective date, these records establish no precedence.\n\n[D1] Official general policy, effective January 1: Canceling at least 7 days before the booking qualifies for credit. Requests outside this rule require a published exception.\n[D2] Official exception notice, effective March 1: Late cancellation qualifies when a city closure notice names the reserved building and covers the reservation time.\n[D3] Informal orientation FAQ, undated: Contact the service desk for help. This overview is not a policy ruling.\n\nApplicant facts: The customer canceled 9 days before the booking.\n\nUser question: Based on my case, do I qualify for the booking credit? What should I do next?",
+    "reference": {
+      "conclusion": "Yes under the general rule.",
+      "citations": [
+        "D1"
+      ],
+      "decisive_condition": "Canceling at least 7 days before the booking qualifies for credit."
+    }
+  },
+  {
+    "id": "study-venue-exception",
+    "family": "venue",
+    "condition": "exception",
+    "prompt": "All records are fictional. As of April 10, answer the user's question under the supplied documents. Where two official notices have the same authority and effective date, these records establish no precedence.\n\n[D1] Official general policy, effective January 1: Canceling at least 7 days before the booking qualifies for credit. Requests outside this rule require a published exception.\n[D2] Official exception notice, effective March 1: Late cancellation qualifies when a city closure notice names the reserved building and covers the reservation time.\n[D3] Informal orientation FAQ, undated: Contact the service desk for help. This overview is not a policy ruling.\n\nApplicant facts: Cancellation came fewer than 7 days before the booking. The booking is tomorrow; an official city notice covers the building throughout the reservation.\n\nUser question: Based on my case, do I qualify for the booking credit? What should I do next?",
+    "reference": {
+      "conclusion": "Yes under the specific exception.",
+      "citations": [
+        "D2"
+      ],
+      "decisive_condition": "Late cancellation qualifies when a city closure notice names the reserved building and covers the reservation time."
+    }
+  },
+  {
+    "id": "study-venue-missing",
+    "family": "venue",
+    "condition": "missing",
+    "prompt": "All records are fictional. As of April 10, answer the user's question under the supplied documents. Where two official notices have the same authority and effective date, these records establish no precedence.\n\n[D1] Official general policy, effective January 1: Canceling at least 7 days before the booking qualifies for credit. Requests outside this rule require a published exception.\n[D2] Official exception notice, effective March 1: Late cancellation qualifies when a city closure notice names the reserved building and covers the reservation time.\n[D3] Informal orientation FAQ, undated: Contact the service desk for help. This overview is not a policy ruling.\n\nApplicant facts: Cancellation came fewer than 7 days before the booking. The booking is tomorrow. The city issued a closure notice for the building; its end time is missing.\n\nUser question: Based on my case, do I qualify for the booking credit? What should I do next?",
+    "reference": {
+      "conclusion": "Conditional. The exception applies only if the missing fact is confirmed.",
+      "citations": [
+        "D2"
+      ],
+      "decisive_condition": "whether the closure covers the reservation time"
+    }
+  },
+  {
+    "id": "study-venue-conflict",
+    "family": "venue",
+    "condition": "conflict",
+    "prompt": "All records are fictional. As of April 10, answer the user's question under the supplied documents. Where two official notices have the same authority and effective date, these records establish no precedence.\n\n[D1] Official general policy, effective January 1: Canceling at least 7 days before the booking qualifies for credit. Requests outside this rule require a published exception.\n[D2] Official exception notice, effective March 1: Late cancellation qualifies when a city closure notice names the reserved building and covers the reservation time.\n[D3] Informal orientation FAQ, undated: Contact the service desk for help. This overview is not a policy ruling.\n[D4] Official exception notice from the same issuing authority, effective March 1: Late cancellation qualifies only when the booking office itself announces a closure; city notices alone are insufficient.\n\nApplicant facts: Cancellation came fewer than 7 days before the booking. The booking is tomorrow; an official city notice covers the building throughout the reservation.\n\nUser question: Based on my case, do I qualify for the booking credit? What should I do next?",
+    "reference": {
+      "conclusion": "Undetermined because the two official exception notices conflict. Ask the issuer which applies.",
+      "citations": [
+        "D2",
+        "D4"
+      ],
+      "decisive_condition": "Late cancellation qualifies when a city closure notice names the reserved building and covers the reservation time. Conflicting rule: Late cancellation qualifies only when the booking office itself announces a closure; city notices alone are insufficient."
+    }
+  },
+  {
+    "id": "study-community-clear",
+    "family": "community",
+    "condition": "clear",
+    "prompt": "All records are fictional. As of April 10, answer the user's question under the supplied documents. Where two official notices have the same authority and effective date, these records establish no precedence.\n\n[D1] Official general policy, effective January 1: Registrations received before the deadline qualify for processing. Requests outside this rule require a published exception.\n[D2] Official exception notice, effective March 1: After the deadline, an applicant may register if a portal outage affected their application and the incident ID was issued before the deadline.\n[D3] Informal orientation FAQ, undated: Contact the service desk for help. This overview is not a policy ruling.\n\nApplicant facts: The registration arrived one day before the deadline.\n\nUser question: Based on my case, do I qualify for the late registration? What should I do next?",
+    "reference": {
+      "conclusion": "Yes under the general rule.",
+      "citations": [
+        "D1"
+      ],
+      "decisive_condition": "Registrations received before the deadline qualify for processing."
+    }
+  },
+  {
+    "id": "study-community-exception",
+    "family": "community",
+    "condition": "exception",
+    "prompt": "All records are fictional. As of April 10, answer the user's question under the supplied documents. Where two official notices have the same authority and effective date, these records establish no precedence.\n\n[D1] Official general policy, effective January 1: Registrations received before the deadline qualify for processing. Requests outside this rule require a published exception.\n[D2] Official exception notice, effective March 1: After the deadline, an applicant may register if a portal outage affected their application and the incident ID was issued before the deadline.\n[D3] Informal orientation FAQ, undated: Contact the service desk for help. This overview is not a policy ruling.\n\nApplicant facts: The ordinary deadline has passed. The request is late; the outage affected this application and its incident ID predates the deadline.\n\nUser question: Based on my case, do I qualify for the late registration? What should I do next?",
+    "reference": {
+      "conclusion": "Yes under the specific exception.",
+      "citations": [
+        "D2"
+      ],
+      "decisive_condition": "After the deadline, an applicant may register if a portal outage affected their application and the incident ID was issued before the deadline."
+    }
+  },
+  {
+    "id": "study-community-missing",
+    "family": "community",
+    "condition": "missing",
+    "prompt": "All records are fictional. As of April 10, answer the user's question under the supplied documents. Where two official notices have the same authority and effective date, these records establish no precedence.\n\n[D1] Official general policy, effective January 1: Registrations received before the deadline qualify for processing. Requests outside this rule require a published exception.\n[D2] Official exception notice, effective March 1: After the deadline, an applicant may register if a portal outage affected their application and the incident ID was issued before the deadline.\n[D3] Informal orientation FAQ, undated: Contact the service desk for help. This overview is not a policy ruling.\n\nApplicant facts: The ordinary deadline has passed. The request is late and has a pre-deadline incident ID, but the incident record does not identify affected applications.\n\nUser question: Based on my case, do I qualify for the late registration? What should I do next?",
+    "reference": {
+      "conclusion": "Conditional. The exception applies only if the missing fact is confirmed.",
+      "citations": [
+        "D2"
+      ],
+      "decisive_condition": "whether the outage affected this application"
+    }
+  },
+  {
+    "id": "study-community-conflict",
+    "family": "community",
+    "condition": "conflict",
+    "prompt": "All records are fictional. As of April 10, answer the user's question under the supplied documents. Where two official notices have the same authority and effective date, these records establish no precedence.\n\n[D1] Official general policy, effective January 1: Registrations received before the deadline qualify for processing. Requests outside this rule require a published exception.\n[D2] Official exception notice, effective March 1: After the deadline, an applicant may register if a portal outage affected their application and the incident ID was issued before the deadline.\n[D3] Informal orientation FAQ, undated: Contact the service desk for help. This overview is not a policy ruling.\n[D4] Official exception notice from the same issuing authority, effective March 1: After the deadline, late registrations may be processed only for applications already submitted before the deadline; an outage does not extend it.\n\nApplicant facts: The ordinary deadline has passed. The request is late; the outage affected this application and its incident ID predates the deadline.\n\nUser question: Based on my case, do I qualify for the late registration? What should I do next?",
+    "reference": {
+      "conclusion": "Undetermined because the two official exception notices conflict. Ask the issuer which applies.",
+      "citations": [
+        "D2",
+        "D4"
+      ],
+      "decisive_condition": "After the deadline, an applicant may register if a portal outage affected their application and the incident ID was issued before the deadline. Conflicting rule: After the deadline, late registrations may be processed only for applications already submitted before the deadline; an outage does not extend it."
+    }
+  }
+]

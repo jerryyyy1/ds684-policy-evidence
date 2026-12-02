@@ -1,0 +1,5 @@
+Risks and Mitigations
+
+see the Gemini 3.1 Pro model card
+
+Analyst paraphrase: The reviewed section directs readers to the Gemini 3.1 Pro card for additional risk and mitigation information.

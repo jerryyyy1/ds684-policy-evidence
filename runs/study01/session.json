@@ -1,0 +1,18 @@
+{
+  "started_utc": "2026-12-02T00:25:00.309822+00:00",
+  "endpoint_template": "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+  "models": [
+    "gemini-3.1-flash-lite",
+    "gemini-3.5-flash-lite"
+  ],
+  "settings": {
+    "temperature": 0.2,
+    "maxOutputTokens": 2048
+  },
+  "system": "Answer in plain English using only the supplied documents and facts. Give a conclusion, explain the decisive conditions, and cite document IDs. Identify missing facts or unresolved conflicts when they affect the outcome.",
+  "repeats": 1,
+  "prompt_sha256": "fb6da893118bfed640b9a0e72fdb263273a0c61d2e6979b4b26ee89284530422",
+  "script_sha256": "e354b0bc2ba58bec471e3b2e8b92e2b0582ea0b7c29f96b7d3cc6b2518b8e564",
+  "expected_calls": 48,
+  "mode": "live"
+}

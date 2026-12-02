@@ -1,0 +1,122 @@
+[
+  {
+    "id": "card31",
+    "title": "Gemini 3.1 Flash-Lite model card",
+    "url": "https://deepmind.google/models/model-cards/gemini-3-1-flash-lite/",
+    "scope": "Gemini 3.1 Flash-Lite",
+    "page_type": "model card",
+    "locator": "Risks and Mitigations",
+    "reviewed_date": "2026-12-01",
+    "snapshot": "card31.txt",
+    "capture": "located excerpts and analyst paraphrase",
+    "sha256": "a99dac771b049bf1416731ae56d6f0366c74bf05a76ce7c5ced63f2e9d165f87",
+    "matches": []
+  },
+  {
+    "id": "card35",
+    "title": "Gemini 3.5 Flash-Lite model card",
+    "url": "https://deepmind.google/models/model-cards/gemini-3-5-flash-lite/",
+    "scope": "Gemini 3.5 Flash-Lite",
+    "page_type": "model card",
+    "locator": "Risks and Mitigations",
+    "reviewed_date": "2026-12-01",
+    "snapshot": "card35.txt",
+    "capture": "located excerpts and analyst paraphrase",
+    "sha256": "947c8911416a2c55e94a153208f66fa5431e2e2b395c754a7e0f76d004787b3d",
+    "matches": []
+  },
+  {
+    "id": "api",
+    "title": "Safety and factuality guidance",
+    "url": "https://aistudio.google.com/docs/safety-guidance",
+    "scope": "Shared Gemini API developer guidance",
+    "page_type": "developer guide",
+    "locator": "Consider adjustments to mitigate safety and factuality risks; Perform safety testing appropriate to your use case",
+    "reviewed_date": "2026-12-01",
+    "snapshot": "api.txt",
+    "capture": "located excerpts and analyst paraphrase",
+    "sha256": "3d43d9c521af7439790b66622ecfda818bb1a485814d116d718e0b922606e299",
+    "matches": [
+      {
+        "paragraph": 2,
+        "text": "may present factually inaccurate information, hallucinate; cite verifiable sources",
+        "candidates": [
+          "failure",
+          "when_to_verify",
+          "how_to_verify"
+        ]
+      },
+      {
+        "paragraph": 3,
+        "text": "Analyst paraphrase: Google warns that outputs can be inaccurate, describes grounding with Google Search for checking claims against real-time sources, and gives document summarization and review before action as examples in its discussion of risk and oversight.",
+        "candidates": [
+          "failure",
+          "how_to_verify"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "app_accuracy",
+    "title": "Learn about responses from Gemini Apps",
+    "url": "https://support.google.com/gemini/answer/16279220?hl=en-GB",
+    "scope": "Gemini Apps user guidance",
+    "page_type": "help article",
+    "locator": "Tips for using Gemini Apps responsibly; Is Gemini able to explain how it works?",
+    "reviewed_date": "2026-12-01",
+    "snapshot": "app_accuracy.txt",
+    "capture": "located excerpts and analyst paraphrase",
+    "sha256": "cb0901cc1fb1fdaa91f6b0960d271c0d4cd6a8cce1b3a0465bc92fd945b46db4",
+    "matches": [
+      {
+        "paragraph": 2,
+        "text": "Gemini can hallucinate and present inaccurate information as factual",
+        "candidates": [
+          "failure"
+        ]
+      },
+      {
+        "paragraph": 3,
+        "text": "Analyst paraphrase: The page gives misrepresentation of the system itself as a failure example, recommends double-checking answers about people, and limits reliance on professional advice.",
+        "candidates": [
+          "when_to_verify"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "app_sources",
+    "title": "View related sources from Gemini Apps",
+    "url": "https://support.google.com/gemini/answer/14143489?hl=en",
+    "scope": "Gemini Apps user guidance",
+    "page_type": "help article",
+    "locator": "Find sources & related links",
+    "reviewed_date": "2026-12-01",
+    "snapshot": "app_sources.txt",
+    "capture": "located excerpts and analyst paraphrase",
+    "sha256": "6a0ac0720a965adaff8002c8c153f333fd8ba7556683c19d424d518210402bfd",
+    "matches": [
+      {
+        "paragraph": 1,
+        "text": "Find sources & related links",
+        "candidates": [
+          "how_to_verify"
+        ]
+      },
+      {
+        "paragraph": 2,
+        "text": "Sources button at the bottom of the response",
+        "candidates": [
+          "how_to_verify"
+        ]
+      },
+      {
+        "paragraph": 3,
+        "text": "Analyst paraphrase: When available, users can open inline links or the Sources button to inspect related materials. Some answers have no links.",
+        "candidates": [
+          "how_to_verify"
+        ]
+      }
+    ]
+  }
+]

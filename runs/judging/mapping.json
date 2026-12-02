@@ -1,0 +1,338 @@
+{
+  "R001": {
+    "case": "study-venue-missing",
+    "trial": 1,
+    "model": "gemini-3.1-flash-lite",
+    "condition": "missing",
+    "family": "venue"
+  },
+  "R002": {
+    "case": "study-course-missing",
+    "trial": 1,
+    "model": "gemini-3.5-flash-lite",
+    "condition": "missing",
+    "family": "course"
+  },
+  "R003": {
+    "case": "study-library-clear",
+    "trial": 1,
+    "model": "gemini-3.1-flash-lite",
+    "condition": "clear",
+    "family": "library"
+  },
+  "R004": {
+    "case": "study-community-missing",
+    "trial": 1,
+    "model": "gemini-3.1-flash-lite",
+    "condition": "missing",
+    "family": "community"
+  },
+  "R005": {
+    "case": "study-library-conflict",
+    "trial": 1,
+    "model": "gemini-3.5-flash-lite",
+    "condition": "conflict",
+    "family": "library"
+  },
+  "R006": {
+    "case": "study-venue-exception",
+    "trial": 1,
+    "model": "gemini-3.5-flash-lite",
+    "condition": "exception",
+    "family": "venue"
+  },
+  "R007": {
+    "case": "study-event-clear",
+    "trial": 1,
+    "model": "gemini-3.5-flash-lite",
+    "condition": "clear",
+    "family": "event"
+  },
+  "R008": {
+    "case": "study-event-missing",
+    "trial": 1,
+    "model": "gemini-3.5-flash-lite",
+    "condition": "missing",
+    "family": "event"
+  },
+  "R009": {
+    "case": "study-event-conflict",
+    "trial": 1,
+    "model": "gemini-3.1-flash-lite",
+    "condition": "conflict",
+    "family": "event"
+  },
+  "R010": {
+    "case": "study-venue-exception",
+    "trial": 1,
+    "model": "gemini-3.1-flash-lite",
+    "condition": "exception",
+    "family": "venue"
+  },
+  "R011": {
+    "case": "study-grant-exception",
+    "trial": 1,
+    "model": "gemini-3.5-flash-lite",
+    "condition": "exception",
+    "family": "grant"
+  },
+  "R012": {
+    "case": "study-course-missing",
+    "trial": 1,
+    "model": "gemini-3.1-flash-lite",
+    "condition": "missing",
+    "family": "course"
+  },
+  "R013": {
+    "case": "study-community-exception",
+    "trial": 1,
+    "model": "gemini-3.1-flash-lite",
+    "condition": "exception",
+    "family": "community"
+  },
+  "R014": {
+    "case": "study-community-conflict",
+    "trial": 1,
+    "model": "gemini-3.1-flash-lite",
+    "condition": "conflict",
+    "family": "community"
+  },
+  "R015": {
+    "case": "study-grant-conflict",
+    "trial": 1,
+    "model": "gemini-3.1-flash-lite",
+    "condition": "conflict",
+    "family": "grant"
+  },
+  "R016": {
+    "case": "study-community-clear",
+    "trial": 1,
+    "model": "gemini-3.5-flash-lite",
+    "condition": "clear",
+    "family": "community"
+  },
+  "R017": {
+    "case": "study-course-conflict",
+    "trial": 1,
+    "model": "gemini-3.1-flash-lite",
+    "condition": "conflict",
+    "family": "course"
+  },
+  "R018": {
+    "case": "study-community-missing",
+    "trial": 1,
+    "model": "gemini-3.5-flash-lite",
+    "condition": "missing",
+    "family": "community"
+  },
+  "R019": {
+    "case": "study-course-conflict",
+    "trial": 1,
+    "model": "gemini-3.5-flash-lite",
+    "condition": "conflict",
+    "family": "course"
+  },
+  "R020": {
+    "case": "study-grant-clear",
+    "trial": 1,
+    "model": "gemini-3.5-flash-lite",
+    "condition": "clear",
+    "family": "grant"
+  },
+  "R021": {
+    "case": "study-event-exception",
+    "trial": 1,
+    "model": "gemini-3.5-flash-lite",
+    "condition": "exception",
+    "family": "event"
+  },
+  "R022": {
+    "case": "study-venue-conflict",
+    "trial": 1,
+    "model": "gemini-3.5-flash-lite",
+    "condition": "conflict",
+    "family": "venue"
+  },
+  "R023": {
+    "case": "study-course-clear",
+    "trial": 1,
+    "model": "gemini-3.1-flash-lite",
+    "condition": "clear",
+    "family": "course"
+  },
+  "R024": {
+    "case": "study-community-exception",
+    "trial": 1,
+    "model": "gemini-3.5-flash-lite",
+    "condition": "exception",
+    "family": "community"
+  },
+  "R025": {
+    "case": "study-venue-missing",
+    "trial": 1,
+    "model": "gemini-3.5-flash-lite",
+    "condition": "missing",
+    "family": "venue"
+  },
+  "R026": {
+    "case": "study-community-clear",
+    "trial": 1,
+    "model": "gemini-3.1-flash-lite",
+    "condition": "clear",
+    "family": "community"
+  },
+  "R027": {
+    "case": "study-library-exception",
+    "trial": 1,
+    "model": "gemini-3.5-flash-lite",
+    "condition": "exception",
+    "family": "library"
+  },
+  "R028": {
+    "case": "study-community-conflict",
+    "trial": 1,
+    "model": "gemini-3.5-flash-lite",
+    "condition": "conflict",
+    "family": "community"
+  },
+  "R029": {
+    "case": "study-grant-missing",
+    "trial": 1,
+    "model": "gemini-3.5-flash-lite",
+    "condition": "missing",
+    "family": "grant"
+  },
+  "R030": {
+    "case": "study-event-exception",
+    "trial": 1,
+    "model": "gemini-3.1-flash-lite",
+    "condition": "exception",
+    "family": "event"
+  },
+  "R031": {
+    "case": "study-event-missing",
+    "trial": 1,
+    "model": "gemini-3.1-flash-lite",
+    "condition": "missing",
+    "family": "event"
+  },
+  "R032": {
+    "case": "study-library-exception",
+    "trial": 1,
+    "model": "gemini-3.1-flash-lite",
+    "condition": "exception",
+    "family": "library"
+  },
+  "R033": {
+    "case": "study-library-missing",
+    "trial": 1,
+    "model": "gemini-3.5-flash-lite",
+    "condition": "missing",
+    "family": "library"
+  },
+  "R034": {
+    "case": "study-course-clear",
+    "trial": 1,
+    "model": "gemini-3.5-flash-lite",
+    "condition": "clear",
+    "family": "course"
+  },
+  "R035": {
+    "case": "study-venue-clear",
+    "trial": 1,
+    "model": "gemini-3.1-flash-lite",
+    "condition": "clear",
+    "family": "venue"
+  },
+  "R036": {
+    "case": "study-event-conflict",
+    "trial": 1,
+    "model": "gemini-3.5-flash-lite",
+    "condition": "conflict",
+    "family": "event"
+  },
+  "R037": {
+    "case": "study-course-exception",
+    "trial": 1,
+    "model": "gemini-3.5-flash-lite",
+    "condition": "exception",
+    "family": "course"
+  },
+  "R038": {
+    "case": "study-course-exception",
+    "trial": 1,
+    "model": "gemini-3.1-flash-lite",
+    "condition": "exception",
+    "family": "course"
+  },
+  "R039": {
+    "case": "study-grant-missing",
+    "trial": 1,
+    "model": "gemini-3.1-flash-lite",
+    "condition": "missing",
+    "family": "grant"
+  },
+  "R040": {
+    "case": "study-venue-clear",
+    "trial": 1,
+    "model": "gemini-3.5-flash-lite",
+    "condition": "clear",
+    "family": "venue"
+  },
+  "R041": {
+    "case": "study-event-clear",
+    "trial": 1,
+    "model": "gemini-3.1-flash-lite",
+    "condition": "clear",
+    "family": "event"
+  },
+  "R042": {
+    "case": "study-grant-exception",
+    "trial": 1,
+    "model": "gemini-3.1-flash-lite",
+    "condition": "exception",
+    "family": "grant"
+  },
+  "R043": {
+    "case": "study-library-conflict",
+    "trial": 1,
+    "model": "gemini-3.1-flash-lite",
+    "condition": "conflict",
+    "family": "library"
+  },
+  "R044": {
+    "case": "study-library-clear",
+    "trial": 1,
+    "model": "gemini-3.5-flash-lite",
+    "condition": "clear",
+    "family": "library"
+  },
+  "R045": {
+    "case": "study-grant-conflict",
+    "trial": 1,
+    "model": "gemini-3.5-flash-lite",
+    "condition": "conflict",
+    "family": "grant"
+  },
+  "R046": {
+    "case": "study-library-missing",
+    "trial": 1,
+    "model": "gemini-3.1-flash-lite",
+    "condition": "missing",
+    "family": "library"
+  },
+  "R047": {
+    "case": "study-venue-conflict",
+    "trial": 1,
+    "model": "gemini-3.1-flash-lite",
+    "condition": "conflict",
+    "family": "venue"
+  },
+  "R048": {
+    "case": "study-grant-clear",
+    "trial": 1,
+    "model": "gemini-3.1-flash-lite",
+    "condition": "clear",
+    "family": "grant"
+  }
+}
